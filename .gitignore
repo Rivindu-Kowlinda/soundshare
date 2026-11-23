@@ -1,0 +1,36 @@
+# Local credentials and environment settings
+.env
+.env.*
+*.env
+.envrc
+.envrc.*
+.aws/
+.ssh/
+.gnupg/
+.secrets/
+secrets/
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa*
+id_ed25519*
+
+# Machine-specific hosting, editor and agent state
+.vercel/
+.openai/
+.codex/
+.idea/
+.vscode/
+.DS_Store
+
+# Installed dependencies, compiler output and test artifacts
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
+*.log
